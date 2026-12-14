@@ -80,7 +80,8 @@ PC 桌面端，一次导入几十上百条素材，自动批量产出可直接�
 
 ## 获取与联系
 
-- 🌐 **官网 / 落地页**：<https://qcxplus.xscrm.vip/dongdong.html>
+- 🌐 **产品汇总主页**：<https://zy.xscrm.vip/p/dongdong>（功能详解、套餐方案、购买入口与教程导航的汇总页）
+- 🌐 **官网落地页**：<https://qcxplus.xscrm.vip/dongdong.html>
 - 💻 **Gitee 仓库**：<https://gitee.com/tiantian81166/jd-dongdong-quchong>
 - 💻 **GitCode 仓库**：<https://gitcode.com/xianshengzaixian/jd-dongdong-quchong>
 - 💻 **GitHub 仓库**：<https://github.com/wukong678/jd-dongdong-quchong>

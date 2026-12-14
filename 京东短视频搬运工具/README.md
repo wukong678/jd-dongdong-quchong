@@ -39,4 +39,4 @@
 
 ---
 
-**获取与联系**：[官网落地页](https://qcxplus.xscrm.vip/dongdong.html) ｜ 微信 `tingyuxuanyt`（备注"东东"）
+**获取与联系**：[产品汇总页](https://zy.xscrm.vip/p/dongdong) ｜ [官网落地页](https://qcxplus.xscrm.vip/dongdong.html) ｜ 微信 `tingyuxuanyt`（备注"东东"）
